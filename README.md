@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 I’m currently working on  <br>- AI & ML based projects  <br>- Full-stack web development projects  <br><br>👯 I’m looking to collaborate on  <br>- Machine Learning projects  <br>- AI research internships  <br>- Open-source beginner friendly projects  <br><br>🤝 I’m looking for help with  <br>- Advanced Deep Learning  <br>- System Design & Scalable Applications  <br>- Research paper writing  <br><br>🌱 I’m currently learning  <br>- Data Structures & Algorithms  <br>- Deep Learning & Neural Networks  <br><br>💬 Ask me about  <br>- Python  <br>- Machine Learning  <br>- Java  <br>- Web Development  <br><br>⚡ Fun fact  <br>- I love turning real-world problems into tech solutions 🚀
+# About Me:
+I’m currently working on  <br>- AI & ML based projects  <br>- Full-stack web development projects  <br><br> I’m looking to collaborate on  <br>- Machine Learning projects  <br>- AI research internships  <br>- Open-source beginner friendly projects  <br><br> I’m looking for help with  <br>- Advanced Deep Learning  <br>- System Design & Scalable Applications  <br>- Research paper writing  <br><br> I’m currently learning  <br>- Data Structures & Algorithms  <br>- Deep Learning & Neural Networks  <br><br>💬 Ask me about  <br>- Python  <br>- Machine Learning  <br>- Java  <br>- Web Development  <br><br> Fun fact  <br>- I love turning real-world problems into tech solutions 
 
 
 ## 🌐 Socials:
